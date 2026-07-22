@@ -1,4 +1,4 @@
-import CanvasWrapper from "@/components/CanvasWrapper";
+import CanvasWrapper from "./components/CanvasWrapper";
 
 export default function Home() {
   return (
